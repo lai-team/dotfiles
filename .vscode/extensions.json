@@ -1,0 +1,7 @@
+{
+    "recommendations": [
+        "gitpod.gitpod-theme",
+        "gitpod.gitpod-flex-remote",
+        "redhat.vscode-yaml"
+    ]
+}
